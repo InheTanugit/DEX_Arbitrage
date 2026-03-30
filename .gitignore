@@ -2,6 +2,7 @@
 node_modules
 artifacts
 cache
+*.mp4
 
 # Hardhat files
 /cache
