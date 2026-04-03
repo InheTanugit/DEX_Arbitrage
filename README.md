@@ -13,11 +13,25 @@ npx hardhat ignition deploy ./ignition/modules/Lock.js
 ```
 # DEX Arbitrage Project
 
-## 
- Testnet Used
-Sepolia Testnet
+## Tech Stack
+
+- Solidity (Smart Contracts)
+- Hardhat (Development & Deployment)
+- Ethers.js (Blockchain interaction)
+- React + Vite (Frontend UI)
+- Sepolia Testnet
 
 ---
+
+## Frontend
+
+```shell
+cd dex-ui
+npm install
+npm run dev
+```
+
+- http://localhost:5173/
 
 ## Deployed Contracts
 
@@ -105,8 +119,20 @@ npx hardhat run scripts/arbitrageSuccess.js --network sepolia
 
 ---
 
+## Known Issue
+
+- Arbitrage may fail with:
+
+- " execution reverted "
+
+- Reason:
+- Insufficient price difference between DEX1 and DEX2
+- High slippage due to low liquidity
+- Trade size too large relative to reserves
+- Contract safety checks reverting unprofitable trades
+
 ## Demo video
 
-https://drive.google.com/file/d/1HAoUPwN3MEwQ9pkbTla6K5lmtM4WguCH/view?usp=sharing
+https://drive.google.com/file/d/1RtOGtfqFzafRDU0s1etxKGPTy270v_Cf/view?usp=sharing
 
 
